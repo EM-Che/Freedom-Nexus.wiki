@@ -1,1 +1,1 @@
-Welcome to the Freedom-Nexus wiki!
+Welcome to Ed Che's WebHive.
