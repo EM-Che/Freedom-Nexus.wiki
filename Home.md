@@ -1,1 +1,1 @@
-Welcome to Ed Che's WebHive.
+Welcome to the WebHive.
