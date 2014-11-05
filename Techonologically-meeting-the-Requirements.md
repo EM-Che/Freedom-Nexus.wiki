@@ -9,6 +9,6 @@ If we are talking about changing over this system, then our discussion, like the
 I Ed Che cannot control you, as in I cannot make you join. Lexi is a disembodied voice of a girl somewhere out there, in America, and I recruit you under her.
 
 Here, at https://github.com/EM-Che/Freedom-Nexus/
-or on twitter, #freemovement
+and on twitter, for taking over.
 
 would be the basis for the links. Build the honey-comb out, or explore honey-combs until you see your unique role, and go run the mission- bring it back. And let's be legion. Occupy-Anonymous webhive, winter 2014. 
