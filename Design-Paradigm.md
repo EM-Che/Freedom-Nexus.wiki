@@ -58,7 +58,7 @@ If you answered a), or c), then you are primarily outside of hive functioner. Th
 
 Know that because of getting through this, we all will have anything available, by instant touch. 
  Know also that there is another option now, ants are ground animals, workers and spirits, and work for each other. 
- There is not control, as in we can't make you. 
+ There is not control, association is voluntary for now. "But if you see as I see, feel as I feel...."
  But enough are going to that's going to make it functional. Whole world free everything, for all people.
 
 EC 
