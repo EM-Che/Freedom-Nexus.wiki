@@ -15,13 +15,14 @@ How it's going to go. #plan user: administrator.
 
  Will work so well when there that any businesses or restaurants will be able to go in, free their houses and stores and drop the profit motive. 
 
- All the stuff will come free. 
- You will not have to pay rent, or other living expenses. 
- We'll hook you up. Free rides and,
+
+All the stuff will come free. <br/>
+ You will not have to pay rent, or other living expenses. <br/>
+ We'll hook you up. Free rides and, <br/>
  By the time that it's apparent, we won't have to.
 
 High IQ but also, creativity and beauty appreciation as we start this. 
- Service. Service is the highest calling of a Christian. 
+ Free service industry. Service is the highest calling of a Christian. 
  If you have power, then you don't have to deal with shit. 
  There is no money. Keep this in mind. If you need something, do you? Then in the future it will be there.
 
