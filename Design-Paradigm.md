@@ -24,7 +24,8 @@ All the stuff will come free. <br/>
 High IQ but also, creativity and beauty appreciation as we start this. 
  Free service industry. Service is the highest calling of a Christian. 
  If you have power, then you don't have to deal with shit. 
- There is no money. Keep this in mind. If you need something, do you? Then in the future it will be there.
+ There is no money. Keep this in mind. If you need something, do you? Then in the future it will be there.<br/> Here is Changing the World – #Freemovement <br/>
+https://pastebin.com/mbHshhpN
 
 Chain of product lines. Available at local organization. 
  Restaurant, also available at that local organization. 
@@ -42,7 +43,7 @@ http://www.reddit.com/r/CGPGrey/comments/2dfh5v/humans_need_not_apply/
 Have more fun if you deal with the folks feel 'em you know. 
  Everyone has a role.
 
-Seek links. 
+Seek links. <br/>
  Catalog and function.
 
 Are you a, or b? Here is your personality test:
